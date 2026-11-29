@@ -1,6 +1,6 @@
 {
-  "_comment": "Synced 2026-11-28 on request (PPU, capacity 20/event day). Spots: Winter Garden 12, Sausalito 8, Ann Arbor 9, Birmingham 14, La Jolla 19; Summit 6 and Jacksonville Beach 10 flat. Added Atlanta, GA Jan 23-24 (30 left). 9 Now Booking (0 sold out / 9 open). Opening Soon carried over (Boston, Dublin). Added West Palm Beach, FL Jan 23-24 (40 left) on request.",
-  "updated": "2026-11-28",
+  "_comment": "Synced 2026-11-29 (PPU, capacity 20/event day). Booked: West Palm Beach 40->32, Ann Arbor 9->8, Winter Garden 12->11; Summit 6, Sausalito 8, Birmingham 14, La Jolla 19, Jacksonville Beach 10, Atlanta 30 flat. Jacksonville Beach metro -> Jacksonville, FL (own market per cities.js 97bb985). 9 Now Booking (0 sold out / 9 open). Opening Soon carried over (Boston, Dublin).",
+  "updated": "2026-11-29",
   "scheduled": [
     {
       "city": "Summit, NJ",
@@ -22,8 +22,8 @@
       "weekend": "Jan 9",
       "weekendStart": "2027-01-09",
       "days": 1,
-      "booked": 11,
-      "spotsLeft": 9,
+      "booked": 12,
+      "spotsLeft": 8,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/Rbh9gUthuQ",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/fb1830e1-d21c-49bc-8e12-e289928de36b-sm.jpg"
@@ -48,8 +48,8 @@
       "weekend": "Jan 9-10",
       "weekendStart": "2027-01-09",
       "days": 2,
-      "booked": 28,
-      "spotsLeft": 12,
+      "booked": 29,
+      "spotsLeft": 11,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/EQ0yNCU1sr",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/796cdb3e-9d70-4c95-a8c0-b9f6fbb9224c-sm.jpg"
@@ -82,8 +82,8 @@
     },
     {
       "city": "Jacksonville Beach, FL",
-      "metro": "Orlando, FL",
-      "metroTag": "city_orlando_fl",
+      "metro": "Jacksonville, FL",
+      "metroTag": "city_jacksonville_fl",
       "weekend": "Jan 16",
       "weekendStart": "2027-01-16",
       "days": 1,
@@ -113,8 +113,8 @@
       "weekend": "Jan 23-24",
       "weekendStart": "2027-01-23",
       "days": 2,
-      "booked": 0,
-      "spotsLeft": 40,
+      "booked": 8,
+      "spotsLeft": 32,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/VB4tEZFeQz",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ce9f9dca-1316-4ffd-b477-f45fe2adde39-sm.jpg"
