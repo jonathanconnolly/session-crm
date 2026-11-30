@@ -1,6 +1,6 @@
 {
-  "_comment": "Synced 2026-11-29 (PPU, capacity 20/event day). Booked: West Palm Beach 40->32, Ann Arbor 9->8, Winter Garden 12->11; Summit 6, Sausalito 8, Birmingham 14, La Jolla 19, Jacksonville Beach 10, Atlanta 30 flat. Jacksonville Beach metro -> Jacksonville, FL (own market per cities.js 97bb985). 9 Now Booking (0 sold out / 9 open). Opening Soon carried over (Boston, Dublin).",
-  "updated": "2026-11-29",
+  "_comment": "Synced 2026-11-30 on request (PPU, capacity 20/event day; prior e432d2d). Spots: Ann Arbor 8->7, Birmingham 14->12, Jacksonville Beach 10->9, West Palm Beach 32->26; others flat. Added Summerlin, NV Jan 30-31 (33 left). 10 Now Booking (0 sold out / 10 open). Opening Soon carried over (Boston, Dublin).",
+  "updated": "2026-11-30",
   "scheduled": [
     {
       "city": "Summit, NJ",
@@ -22,8 +22,8 @@
       "weekend": "Jan 9",
       "weekendStart": "2027-01-09",
       "days": 1,
-      "booked": 12,
-      "spotsLeft": 8,
+      "booked": 13,
+      "spotsLeft": 7,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/Rbh9gUthuQ",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/fb1830e1-d21c-49bc-8e12-e289928de36b-sm.jpg"
@@ -61,8 +61,8 @@
       "weekend": "Jan 10",
       "weekendStart": "2027-01-10",
       "days": 1,
-      "booked": 6,
-      "spotsLeft": 14,
+      "booked": 8,
+      "spotsLeft": 12,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/n-zVO9lHY4",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/9ed73c6b-e076-4b2b-80c3-4328a6a90bf1-sm.jpg"
@@ -87,8 +87,8 @@
       "weekend": "Jan 16",
       "weekendStart": "2027-01-16",
       "days": 1,
-      "booked": 10,
-      "spotsLeft": 10,
+      "booked": 11,
+      "spotsLeft": 9,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/pCj9EWxpWQ",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ac82bc98-6b1a-4e10-ac79-55d43397395e-sm.jpg"
@@ -113,11 +113,24 @@
       "weekend": "Jan 23-24",
       "weekendStart": "2027-01-23",
       "days": 2,
-      "booked": 8,
-      "spotsLeft": 32,
+      "booked": 14,
+      "spotsLeft": 26,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/VB4tEZFeQz",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ce9f9dca-1316-4ffd-b477-f45fe2adde39-sm.jpg"
+    },
+    {
+      "city": "Summerlin, NV",
+      "metro": "Las Vegas, NV",
+      "metroTag": "city_las_vegas_nv",
+      "weekend": "Jan 30-31",
+      "weekendStart": "2027-01-30",
+      "days": 2,
+      "booked": 7,
+      "spotsLeft": 33,
+      "status": "now_open",
+      "sessionUrl": "https://book.usesession.com/s/xYCeTY5xeG",
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/70d8eba0-a61a-4692-8ca5-657613d28cd1-sm.jpg"
     },
 
     {
