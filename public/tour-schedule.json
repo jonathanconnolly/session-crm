@@ -1,5 +1,5 @@
 {
-  "_comment": "Synced 2026-11-30 (scheduled run; PPU, capacity 20/event day; prior 418af34). Spots: West Palm Beach 26->25; others flat vs 418af34. Earlier today (418af34): Ann Arbor 8->7, Birmingham 14->12, Jacksonville Beach 10->9, West Palm Beach 32->26, added Summerlin, NV Jan 30-31. 10 Now Booking (0 sold out / 10 open). Opening Soon carried over (Boston, Dublin). Synced on request 11/30 12:40: added Dallas, TX Jan 30-31 (25 left); West Palm Beach 25->26.",
+  "_comment": "Synced 2026-11-30 (scheduled re-run; PPU, capacity 20/event day; prior fef233d). Spots: Summit 6->5; others flat vs fef233d (Dallas 25, WPB 26, Ann Arbor 7, Sausalito 8, WG 11, Birmingham 12, La Jolla 19, Jax Beach 9, Atlanta 30, Summerlin 33). 11 Now Booking (0 sold out / 11 open). Opening Soon carried over (Boston, Dublin).",
   "updated": "2026-11-30",
   "scheduled": [
     {
@@ -9,8 +9,8 @@
       "weekend": "Dec 4 & 6",
       "weekendStart": "2026-12-04",
       "days": 1,
-      "booked": 14,
-      "spotsLeft": 6,
+      "booked": 15,
+      "spotsLeft": 5,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/AEQTwLeg_F",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/316386de-3144-41c6-b242-15bc0fe74b9d-sm.png"
