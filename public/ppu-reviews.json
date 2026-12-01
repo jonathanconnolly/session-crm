@@ -1,6 +1,6 @@
 {
   "_comment": "PPU review pool for every ppuR slider on personalitypopup.com. Order = rank (best first). q = full review text (verbatim), s = optional short excerpt for compact sliders (Book). Pages pull this live; the daily ppu-google-review-count task adds new 5-star Google reviews here.",
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "reviews": [
     {
       "n": "Jessica",
@@ -115,6 +115,11 @@
       "q": "Laura and Meghan were amazing! They made my boys feel comfortable and the session was enjoyable for all. They truly captured their individual personalities. Joy is bursting from every photo. My biggest problem is narrowing down which ones to print.",
       "s": "Joy is bursting from every photo. My biggest problem is narrowing down which ones to print.",
       "added": "2026-10-15"
+    },
+    {
+      "n": "Liz L.",
+      "q": "This is our 2nd year doing this & the pictures are truly so special!! We will be back for 2027’s pop up & every year after that. LOVE LOVE LOVE",
+      "added": "2026-12-01"
     },
     {
       "n": "Komal",
