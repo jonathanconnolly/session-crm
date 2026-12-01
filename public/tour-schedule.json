@@ -1,6 +1,6 @@
 {
-  "_comment": "Synced 2026-11-30 (scheduled re-run; PPU, capacity 20/event day; prior fef233d). Spots: Summit 6->5; others flat vs fef233d (Dallas 25, WPB 26, Ann Arbor 7, Sausalito 8, WG 11, Birmingham 12, La Jolla 19, Jax Beach 9, Atlanta 30, Summerlin 33). 11 Now Booking (0 sold out / 11 open). Opening Soon carried over (Boston, Dublin).",
-  "updated": "2026-11-30",
+  "_comment": "Synced 2026-12-01 (scheduled; PPU, capacity 20/event day; prior 9969b22). Spots: West Palm Beach 26->24; others flat (Summit 5, Ann Arbor 7, Sausalito 8, WG 11, Birmingham 12, La Jolla 19, Jax Beach 9, Atlanta 30, Dallas 25, Summerlin 33). 11 Now Booking (0 sold out / 11 open). Opening Soon carried over (Boston, Dublin).",
+  "updated": "2026-12-01",
   "scheduled": [
     {
       "city": "Summit, NJ",
@@ -113,8 +113,8 @@
       "weekend": "Jan 23-24",
       "weekendStart": "2027-01-23",
       "days": 2,
-      "booked": 14,
-      "spotsLeft": 26,
+      "booked": 16,
+      "spotsLeft": 24,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/VB4tEZFeQz",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ce9f9dca-1316-4ffd-b477-f45fe2adde39-sm.jpg"
