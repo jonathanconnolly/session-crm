@@ -1,5 +1,5 @@
 {
-  "_comment": "Synced 2026-12-04 from Use Session (20/day cap). Summit 5->4, Ann Arbor 6->5, Birmingham 8->6, La Jolla 15->14, Atlanta 28->9 (Jan 24 day mostly reserved/blocked in Session), Dallas 23->21, Summerlin 30->26. Flat: Sausalito 6, Winter Garden 11, Jacksonville Beach 4, West Palm Beach 16. 11 Now Booking (0 sold out / 11 open). Opening Soon carried over. 12/4 on request: Atlanta is now Jan 23 only (1 day, 8 left); Jan 24 moved to a separate Alpharetta event pinned on the site.",
+  "_comment": "Synced 2026-12-04 from Use Session (20/day cap). Summit 5->4, Ann Arbor 6->5, Birmingham 8->6, La Jolla 15->14, Atlanta 28->9 (Jan 24 day mostly reserved/blocked in Session), Dallas 23->21, Summerlin 30->26. Flat: Sausalito 6, Winter Garden 11, Jacksonville Beach 4, West Palm Beach 16. 11 Now Booking (0 sold out / 11 open). Opening Soon carried over. 12/4 on request: Atlanta is now Jan 23 only (1 day, 8 left); Jan 24 moved to a separate Alpharetta event pinned on the site. Sync 12/4 10:08 on request: BHM 6->5, Jax Beach 4->2, ATL 8->7; Alpharetta Jan 24 now published (19 left).",
   "updated": "2026-12-04",
   "scheduled": [
     {
@@ -61,8 +61,8 @@
       "weekend": "Jan 10",
       "weekendStart": "2027-01-10",
       "days": 1,
-      "booked": 14,
-      "spotsLeft": 6,
+      "booked": 15,
+      "spotsLeft": 5,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/n-zVO9lHY4",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/9ed73c6b-e076-4b2b-80c3-4328a6a90bf1-sm.jpg"
@@ -87,8 +87,8 @@
       "weekend": "Jan 16",
       "weekendStart": "2027-01-16",
       "days": 1,
-      "booked": 16,
-      "spotsLeft": 4,
+      "booked": 18,
+      "spotsLeft": 2,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/pCj9EWxpWQ",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ac82bc98-6b1a-4e10-ac79-55d43397395e-sm.jpg"
@@ -100,8 +100,8 @@
       "weekend": "Jan 23",
       "weekendStart": "2027-01-23",
       "days": 1,
-      "booked": 12,
-      "spotsLeft": 8,
+      "booked": 13,
+      "spotsLeft": 7,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/XqY--ggIAM",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/1096e2c0-03c9-4e25-9ef0-b42746a266d2-sm.jpg"
@@ -118,6 +118,19 @@
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/VB4tEZFeQz",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ce9f9dca-1316-4ffd-b477-f45fe2adde39-sm.jpg"
+    },
+    {
+      "city": "Alpharetta, GA",
+      "metro": "Atlanta, GA",
+      "metroTag": "city_atlanta_ga",
+      "weekend": "Jan 24",
+      "weekendStart": "2027-01-24",
+      "days": 1,
+      "booked": 1,
+      "spotsLeft": 19,
+      "status": "now_open",
+      "sessionUrl": "https://book.usesession.com/s/vx08Mwvt_0",
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ff70a512-3fd5-4410-8b6f-d53a2e39e724-sm.jpg"
     },
     {
       "city": "Dallas, TX",
