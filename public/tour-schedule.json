@@ -1,5 +1,5 @@
 {
-  "_comment": "Synced 2026-12-04 from Use Session (20/day cap). Summit 5->4, Ann Arbor 6->5, Birmingham 8->6, La Jolla 15->14, Atlanta 28->9 (Jan 24 day mostly reserved/blocked in Session), Dallas 23->21, Summerlin 30->26. Flat: Sausalito 6, Winter Garden 11, Jacksonville Beach 4, West Palm Beach 16. 11 Now Booking (0 sold out / 11 open). Opening Soon carried over.",
+  "_comment": "Synced 2026-12-04 from Use Session (20/day cap). Summit 5->4, Ann Arbor 6->5, Birmingham 8->6, La Jolla 15->14, Atlanta 28->9 (Jan 24 day mostly reserved/blocked in Session), Dallas 23->21, Summerlin 30->26. Flat: Sausalito 6, Winter Garden 11, Jacksonville Beach 4, West Palm Beach 16. 11 Now Booking (0 sold out / 11 open). Opening Soon carried over. 12/4 on request: Atlanta is now Jan 23 only (1 day, 8 left); Jan 24 moved to a separate Alpharetta event pinned on the site.",
   "updated": "2026-12-04",
   "scheduled": [
     {
@@ -97,11 +97,11 @@
       "city": "Atlanta, GA",
       "metro": "Atlanta, GA",
       "metroTag": "city_atlanta_ga",
-      "weekend": "Jan 23-24",
+      "weekend": "Jan 23",
       "weekendStart": "2027-01-23",
-      "days": 2,
-      "booked": 31,
-      "spotsLeft": 9,
+      "days": 1,
+      "booked": 12,
+      "spotsLeft": 8,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/XqY--ggIAM",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/1096e2c0-03c9-4e25-9ef0-b42746a266d2-sm.jpg"
@@ -145,6 +145,7 @@
       "sessionUrl": "https://book.usesession.com/s/xYCeTY5xeG",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/70d8eba0-a61a-4692-8ca5-657613d28cd1-sm.jpg"
     },
+
     {
       "city": "Boston, MA",
       "metro": "Boston, MA",
