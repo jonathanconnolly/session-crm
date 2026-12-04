@@ -1,16 +1,18 @@
 {
-  "_comment": "Videos shown in the second row of the portfolio strip on personalitypopup.com (video, rule, video, rule...). Array order = display order. Adding an entry shows it everywhere the strip appears, with no deploy. src/poster are site paths under /media/video/ (files live in ppu-web src/media/video/). start = seconds to begin at, optional. The two below are the behind-the-scenes clips from /join, standing in until Jonathan's event videos are added.",
+  "_comment": "Videos for the two hero cells on personalitypopup.com (first entry = the face cell, second = the busier cell). src/poster are site paths under /media/video/ (files live in ppu-web src/media/video/). start and end are seconds: a tile loops just that window, which is how a long clip is held on one scene. The two below are the behind-the-scenes clips from /join, standing in until Jonathan's event videos are added.",
   "updated": "2026-12-04",
   "videos": [
     {
       "src": "/media/video/join-1.mp4",
       "poster": "/media/video/join-1.jpg",
-      "start": 2
+      "start": 1,
+      "end": 7
     },
     {
       "src": "/media/video/join-2.mp4",
       "poster": "/media/video/join-2.jpg",
-      "start": 0
+      "start": 0,
+      "end": 9
     }
   ]
 }
