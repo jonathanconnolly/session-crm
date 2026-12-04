@@ -1,5 +1,16 @@
 {
-  "_comment": "The content videos shown by the [data-ppu-videos] row on personalitypopup.com. Array order = display order. Add an entry to add a video anywhere the row appears; no code change needed. src and poster are site paths under /media/video/ (files live in ppu-web src/media/video/). start = seconds to begin at, optional.",
+  "_comment": "Videos shown in the second row of the portfolio strip on personalitypopup.com (video, rule, video, rule...). Array order = display order. Adding an entry shows it everywhere the strip appears, with no deploy. src/poster are site paths under /media/video/ (files live in ppu-web src/media/video/). start = seconds to begin at, optional. The two below are the behind-the-scenes clips from /join, standing in until Jonathan's event videos are added.",
   "updated": "2026-12-04",
-  "videos": []
+  "videos": [
+    {
+      "src": "/media/video/join-1.mp4",
+      "poster": "/media/video/join-1.jpg",
+      "start": 2
+    },
+    {
+      "src": "/media/video/join-2.mp4",
+      "poster": "/media/video/join-2.jpg",
+      "start": 0
+    }
+  ]
 }
