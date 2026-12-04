@@ -1,6 +1,6 @@
 {
-  "_comment": "Synced 2026-12-03 (scheduled; PPU, capacity 20/event day; prior 048985e). Spots: Summit 4->5, Sausalito 8->6, Birmingham 10->8, La Jolla 19->15, Jacksonville Beach 7->4, West Palm Beach 20->16, Dallas 25->23, Summerlin 33->30; others flat. 11 Now Booking (0 sold out / 11 open). Opening Soon carried over (Boston, Dublin).",
-  "updated": "2026-12-03",
+  "_comment": "Synced 2026-12-04 from Use Session (20/day cap). Summit 5->4, Ann Arbor 6->5, Birmingham 8->6, La Jolla 15->14, Atlanta 28->9 (Jan 24 day mostly reserved/blocked in Session), Dallas 23->21, Summerlin 30->26. Flat: Sausalito 6, Winter Garden 11, Jacksonville Beach 4, West Palm Beach 16. 11 Now Booking (0 sold out / 11 open). Opening Soon carried over.",
+  "updated": "2026-12-04",
   "scheduled": [
     {
       "city": "Summit, NJ",
@@ -9,8 +9,8 @@
       "weekend": "Dec 4 & 6",
       "weekendStart": "2026-12-04",
       "days": 1,
-      "booked": 15,
-      "spotsLeft": 5,
+      "booked": 16,
+      "spotsLeft": 4,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/AEQTwLeg_F",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/316386de-3144-41c6-b242-15bc0fe74b9d-sm.png"
@@ -22,8 +22,8 @@
       "weekend": "Jan 9",
       "weekendStart": "2027-01-09",
       "days": 1,
-      "booked": 14,
-      "spotsLeft": 6,
+      "booked": 15,
+      "spotsLeft": 5,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/Rbh9gUthuQ",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/fb1830e1-d21c-49bc-8e12-e289928de36b-sm.jpg"
@@ -61,8 +61,8 @@
       "weekend": "Jan 10",
       "weekendStart": "2027-01-10",
       "days": 1,
-      "booked": 12,
-      "spotsLeft": 8,
+      "booked": 14,
+      "spotsLeft": 6,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/n-zVO9lHY4",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/9ed73c6b-e076-4b2b-80c3-4328a6a90bf1-sm.jpg"
@@ -74,8 +74,8 @@
       "weekend": "Jan 16-17",
       "weekendStart": "2027-01-16",
       "days": 2,
-      "booked": 25,
-      "spotsLeft": 15,
+      "booked": 26,
+      "spotsLeft": 14,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/2zIHJWk2pP",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/6021469e-1b28-4651-bd86-fdee439abc99-sm.jpg"
@@ -100,8 +100,8 @@
       "weekend": "Jan 23-24",
       "weekendStart": "2027-01-23",
       "days": 2,
-      "booked": 12,
-      "spotsLeft": 28,
+      "booked": 31,
+      "spotsLeft": 9,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/XqY--ggIAM",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/1096e2c0-03c9-4e25-9ef0-b42746a266d2-sm.jpg"
@@ -126,8 +126,8 @@
       "weekend": "Jan 30-31",
       "weekendStart": "2027-01-30",
       "days": 2,
-      "booked": 17,
-      "spotsLeft": 23,
+      "booked": 19,
+      "spotsLeft": 21,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/pnoXfl8Sg1",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0f2b5d7f-0ba8-4291-af90-35e6f8315d94-sm.jpg"
@@ -139,8 +139,8 @@
       "weekend": "Jan 30-31",
       "weekendStart": "2027-01-30",
       "days": 2,
-      "booked": 10,
-      "spotsLeft": 30,
+      "booked": 14,
+      "spotsLeft": 26,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/xYCeTY5xeG",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/70d8eba0-a61a-4692-8ca5-657613d28cd1-sm.jpg"
