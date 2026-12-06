@@ -1,6 +1,6 @@
 {
   "_comment": "PPU review pool for every ppuR slider on personalitypopup.com. Order = rank (best first). q = full review text (verbatim), s = optional short excerpt for compact sliders (Book). Pages pull this live; the daily ppu-google-review-count task adds new 5-star Google reviews here.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-06",
   "reviews": [
     {
       "n": "Jessica",
@@ -103,6 +103,11 @@
       "q": "We love Personality Pop Up! It captures the true essence of our kids at this moment and helps us remember just how they were! The entire experience is so relaxed and easy, would book this again and again!",
       "s": "We love Personality Pop Up! It captures the true essence of our kids at this moment and helps us remember just how they were!",
       "added": "2026-11-16"
+    },
+    {
+      "n": "Courtney O.",
+      "q": "We absolutely love our photos! They captured our baby boy so well, his sweet and goofy personality shines through.",
+      "added": "2026-12-06"
     },
     {
       "n": "Amanda",
