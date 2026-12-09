@@ -1,6 +1,6 @@
 {
   "_comment": "PPU review pool for every ppuR slider on personalitypopup.com. Order = rank (best first). q = full review text (verbatim), s = optional short excerpt for compact sliders (Book). Pages pull this live; the daily ppu-google-review-count task adds new 5-star Google reviews here.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "reviews": [
     {
       "n": "Jessica",
@@ -307,6 +307,11 @@
       "n": "Kristina B.",
       "q": "I am blown away by how amazing the photos of my kids came out. HIGHLY RECOMMEND!!!!",
       "added": "2026-10-16"
+    },
+    {
+      "n": "Lauren B.",
+      "q": "Such a fun and easy experience - the photos are fantastic and will be treasured forever 💗",
+      "added": "2026-12-09"
     },
     {
       "n": "Leila",
