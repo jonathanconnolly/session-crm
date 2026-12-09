@@ -1,10 +1,10 @@
 {
   "_comment": "Live counts for personalitypopup.com, same pattern as google-reviews.json. Updated daily by the ppu-stats-sync scheduled task. Anything the site shows from here is rounded DOWN and suffixed with + so a stale file never overstates.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "instagram": {
     "username": "personalitypopup",
     "ig_user_id": "17841465229916899",
-    "followers": 19724,
-    "updated": "2026-12-08"
+    "followers": 19751,
+    "updated": "2026-12-09"
   }
 }
