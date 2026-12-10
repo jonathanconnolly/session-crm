@@ -1,6 +1,6 @@
 {
-  "_comment": "Synced 2026-12-09 from Use Session (20/day cap). Jacksonville Beach REOPENED 0->7 (Jan 17 day added, now Jan 16-17). Sausalito 6->4, Summerlin 16->14, Birmingham 3->2, Atlanta 3->2, La Jolla 10->9, Dallas 15->14. Flat: Ann Arbor 3, West Palm Beach 13, Alpharetta 18, Winter Garden 10. 11 Now Booking (0 sold out / 11 open). Thumbnails + session links unchanged. Opening Soon carried over.",
-  "updated": "2026-12-09",
+  "_comment": "Synced 2026-12-10 from Use Session (20/day cap). Birmingham SOLD OUT 2->0 (Jan 10). Dallas 14->10, Winter Garden 10->9. Flat: Ann Arbor 3, Sausalito 4, La Jolla 9, Jacksonville Beach 7, Atlanta 2, West Palm Beach 13, Alpharetta 18, Summerlin 14. 11 Now Booking (1 sold out / 10 open). Thumbnails + session links unchanged. Opening Soon carried over.",
+  "updated": "2026-12-10",
   "scheduled": [
     {
       "city": "Ann Arbor, MI",
@@ -35,8 +35,8 @@
       "weekend": "Jan 9-10",
       "weekendStart": "2027-01-09",
       "days": 2,
-      "booked": 30,
-      "spotsLeft": 10,
+      "booked": 31,
+      "spotsLeft": 9,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/EQ0yNCU1sr",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/796cdb3e-9d70-4c95-a8c0-b9f6fbb9224c-sm.jpg"
@@ -48,9 +48,9 @@
       "weekend": "Jan 10",
       "weekendStart": "2027-01-10",
       "days": 1,
-      "booked": 18,
-      "spotsLeft": 2,
-      "status": "now_open",
+      "booked": 20,
+      "spotsLeft": 0,
+      "status": "sold_out",
       "sessionUrl": "https://book.usesession.com/s/n-zVO9lHY4",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/9ed73c6b-e076-4b2b-80c3-4328a6a90bf1-sm.jpg"
     },
@@ -126,8 +126,8 @@
       "weekend": "Jan 30-31",
       "weekendStart": "2027-01-30",
       "days": 2,
-      "booked": 26,
-      "spotsLeft": 14,
+      "booked": 30,
+      "spotsLeft": 10,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/pnoXfl8Sg1",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0f2b5d7f-0ba8-4291-af90-35e6f8315d94-sm.jpg"
