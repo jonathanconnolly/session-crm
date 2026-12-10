@@ -1,6 +1,6 @@
 {
   "_comment": "PPU review pool for every ppuR slider on personalitypopup.com. Order = rank (best first). q = full review text (verbatim), s = optional short excerpt for compact sliders (Book). Pages pull this live; the daily ppu-google-review-count task adds new 5-star Google reviews here.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "reviews": [
     {
       "n": "Jessica",
@@ -41,6 +41,12 @@
       "added": "2026-10-15"
     },
     {
+      "n": "Lauren S.",
+      "q": "This session was magic - my 5 year old loves the camera, but my 3 year old absolutely hates having his picture taken. In the case of our short shoot, he went from crying & refusing to participate to actually enjoying the experience. The photos are honestly breathtaking - I can't wait for their next visit!",
+      "s": "The photos are honestly breathtaking - I can't wait for their next visit!",
+      "added": "2026-12-10"
+    },
+    {
       "n": "Christina",
       "q": "This is the most beautiful and amazing thing I have ever seen. I booked this on a whim as a birthday present for myself and this made every penny worth it. Your photos will be a part of our family and all over our home for the rest of our lives!",
       "added": "2026-10-15"
@@ -68,6 +74,12 @@
       "q": "Just book this — you will absolutely NOT regret it! I cannot believe how insanely adorable these photos turned out from my two unruly kiddos who are usually everywhere all at once!",
       "s": "Just book this. You will absolutely NOT regret it.",
       "added": "2026-10-15"
+    },
+    {
+      "n": "Heather Y.",
+      "q": "The most priceless photos of my daughter I could ever imagine! Not to mention, a wonderful experience from start to finish. I am beyond impressed by this amazing team and will be making this an annual tradition. THANK YOU for these priceless treasured photos!!!",
+      "s": "The most priceless photos of my daughter I could ever imagine! Not to mention, a wonderful experience from start to finish.",
+      "added": "2026-12-10"
     },
     {
       "n": "Courtney",
@@ -422,11 +434,6 @@
     {
       "n": "Nicole",
       "q": "We just got the photos back and cannot stop smiling.",
-      "added": "2026-10-15"
-    },
-    {
-      "n": "Lindsay",
-      "q": "My children had a great time and it was so fun to watch how much they were enjoying the process.",
       "added": "2026-10-15"
     }
   ]
