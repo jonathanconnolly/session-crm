@@ -1,6 +1,6 @@
 {
-  "_comment": "Synced 2026-12-12 from Use Session (20/day cap). Sausalito SOLD OUT (4->0) and Atlanta SOLD OUT (1->0). Dallas 10->7, Winter Garden 9->7, West Palm Beach 10->9, La Jolla 6->5. Flat: Ann Arbor 2, Jacksonville Beach 7, Alpharetta 18, Summerlin 14. Birmingham still SOLD OUT. 11 Now Booking (3 sold out / 8 open). Thumbnails + session links unchanged. Opening Soon carried over.",
-  "updated": "2026-12-12",
+  "_comment": "Synced 2026-12-13 from Use Session (20/day cap). Summerlin 14->13. Flat: Ann Arbor 2, Winter Garden 7, La Jolla 5, Jacksonville Beach 7, West Palm Beach 9, Alpharetta 18, Dallas 7. Sausalito, Birmingham, Atlanta still SOLD OUT. 11 Now Booking (3 sold out / 8 open). Thumbnails + session links unchanged. Opening Soon carried over.",
+  "updated": "2026-12-13",
   "scheduled": [
     {
       "city": "Ann Arbor, MI",
@@ -139,8 +139,8 @@
       "weekend": "Jan 30-31",
       "weekendStart": "2027-01-30",
       "days": 2,
-      "booked": 26,
-      "spotsLeft": 14,
+      "booked": 27,
+      "spotsLeft": 13,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/xYCeTY5xeG",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/70d8eba0-a61a-4692-8ca5-657613d28cd1-sm.jpg"
