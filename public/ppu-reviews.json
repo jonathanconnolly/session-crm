@@ -1,6 +1,6 @@
 {
   "_comment": "PPU review pool for every ppuR slider on personalitypopup.com. Order = rank (best first). q = full review text (verbatim), s = optional short excerpt for compact sliders (Book). Pages pull this live; the daily ppu-google-review-count task adds new 5-star Google reviews here.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "reviews": [
     {
       "n": "Jessica",
@@ -126,6 +126,11 @@
       "q": "Somehow they captured not just beautiful photos, but who my children are — their personalities, expressions, and little details I never want to forget. These are images I will treasure for the rest of my life.",
       "s": "Somehow they captured not just beautiful photos, but who my children are. Images I will treasure for the rest of my life.",
       "added": "2026-10-15"
+    },
+    {
+      "n": "Janet L.",
+      "q": "Laura was fantastic! She made my son feel so comfortable. She was warm and engaging and the photos turned out incredible. I highly recommend!",
+      "added": "2026-12-13"
     },
     {
       "n": "Lisa",
@@ -429,11 +434,6 @@
     {
       "n": "Ana",
       "q": "They managed to wrangle my one year old to capture some amazing shots.",
-      "added": "2026-10-15"
-    },
-    {
-      "n": "Nicole",
-      "q": "We just got the photos back and cannot stop smiling.",
       "added": "2026-10-15"
     }
   ]
