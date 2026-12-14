@@ -1,6 +1,6 @@
 {
   "_comment": "PPU review pool for every ppuR slider on personalitypopup.com. Order = rank (best first). q = full review text (verbatim), s = optional short excerpt for compact sliders (Book). Pages pull this live; the daily ppu-google-review-count task adds new 5-star Google reviews here.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "reviews": [
     {
       "n": "Jessica",
@@ -28,6 +28,12 @@
       "n": "Lindsay",
       "q": "I got Instagram targeted for the Personality Popup coming to our area and, against my better judgement, shelled out for the expensive 15 minute session. My husband was less than enthused. We just got the photos back and I am floored. They are better than I even imagined. I would do this shoot every year if I could! 10/10 recommend",
       "added": "2026-10-15"
+    },
+    {
+      "n": "Sandra N.",
+      "q": "I don’t know how I am going to get any work done starting at my kids photos! I love that they were able to capture them at this age with their beautiful bubbly personalities. Our kids are only little for a short while and I really wanted to bottle their faces forever.",
+      "s": "Our kids are only little for a short while and I really wanted to bottle their faces forever.",
+      "added": "2026-12-14"
     },
     {
       "n": "Brittany C.",
@@ -429,11 +435,6 @@
     {
       "n": "AJ",
       "q": "We'll cherish these photos forever. Little kids don't last!",
-      "added": "2026-10-15"
-    },
-    {
-      "n": "Ana",
-      "q": "They managed to wrangle my one year old to capture some amazing shots.",
       "added": "2026-10-15"
     }
   ]
