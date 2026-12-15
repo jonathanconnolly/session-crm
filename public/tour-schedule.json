@@ -1,6 +1,6 @@
 {
-  "_comment": "Now Booking sync 2026-12-14 (prior fd5e7e0): Winter Garden 7->6, La Jolla 5->4, West Palm Beach 9->5, Alpharetta 18->17, Dallas 7->3. 11 Now Booking (3 sold out / 8 open). Opening Soon carried over.",
-  "updated": "2026-12-14",
+  "_comment": "Now Booking sync 2026-12-15 (prior 2b5a602): Dallas SOLD OUT 3->0, La Jolla 4->2, West Palm Beach 5->4, Winter Garden 6->7 (spot released). 11 Now Booking (4 sold out / 7 open). Opening Soon carried over.",
+  "updated": "2026-12-15",
   "scheduled": [
     {
       "city": "Ann Arbor, MI",
@@ -35,8 +35,8 @@
       "weekend": "Jan 9-10",
       "weekendStart": "2027-01-09",
       "days": 2,
-      "booked": 34,
-      "spotsLeft": 6,
+      "booked": 33,
+      "spotsLeft": 7,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/EQ0yNCU1sr",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/796cdb3e-9d70-4c95-a8c0-b9f6fbb9224c-sm.jpg"
@@ -61,8 +61,8 @@
       "weekend": "Jan 16-17",
       "weekendStart": "2027-01-16",
       "days": 2,
-      "booked": 36,
-      "spotsLeft": 4,
+      "booked": 38,
+      "spotsLeft": 2,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/2zIHJWk2pP",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/6021469e-1b28-4651-bd86-fdee439abc99-sm.jpg"
@@ -100,8 +100,8 @@
       "weekend": "Jan 23-24",
       "weekendStart": "2027-01-23",
       "days": 2,
-      "booked": 35,
-      "spotsLeft": 5,
+      "booked": 36,
+      "spotsLeft": 4,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/VB4tEZFeQz",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ce9f9dca-1316-4ffd-b477-f45fe2adde39-sm.jpg"
@@ -126,9 +126,9 @@
       "weekend": "Jan 30-31",
       "weekendStart": "2027-01-30",
       "days": 2,
-      "booked": 37,
-      "spotsLeft": 3,
-      "status": "now_open",
+      "booked": 40,
+      "spotsLeft": 0,
+      "status": "sold_out",
       "sessionUrl": "https://book.usesession.com/s/pnoXfl8Sg1",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0f2b5d7f-0ba8-4291-af90-35e6f8315d94-sm.jpg"
     },
