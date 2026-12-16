@@ -1,6 +1,6 @@
 {
-  "_comment": "Now Booking sync 2026-12-15 (prior 2b5a602): Dallas SOLD OUT 3->0, La Jolla 4->2, West Palm Beach 5->4, Winter Garden 6->7 (spot released). 11 Now Booking (4 sold out / 7 open). Opening Soon carried over.",
-  "updated": "2026-12-15",
+  "_comment": "Now Booking sync 2026-12-16 (prior a0eb891): La Jolla 2->1, Alpharetta 17->16, Summerlin 13->11. 11 Now Booking (4 sold out / 7 open). Opening Soon carried over.",
+  "updated": "2026-12-16",
   "scheduled": [
     {
       "city": "Ann Arbor, MI",
@@ -61,8 +61,8 @@
       "weekend": "Jan 16-17",
       "weekendStart": "2027-01-16",
       "days": 2,
-      "booked": 38,
-      "spotsLeft": 2,
+      "booked": 39,
+      "spotsLeft": 1,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/2zIHJWk2pP",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/6021469e-1b28-4651-bd86-fdee439abc99-sm.jpg"
@@ -113,8 +113,8 @@
       "weekend": "Jan 24",
       "weekendStart": "2027-01-24",
       "days": 1,
-      "booked": 3,
-      "spotsLeft": 17,
+      "booked": 4,
+      "spotsLeft": 16,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/vx08Mwvt_0",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ff70a512-3fd5-4410-8b6f-d53a2e39e724-sm.jpg"
@@ -139,8 +139,8 @@
       "weekend": "Jan 30-31",
       "weekendStart": "2027-01-30",
       "days": 2,
-      "booked": 27,
-      "spotsLeft": 13,
+      "booked": 29,
+      "spotsLeft": 11,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/xYCeTY5xeG",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/70d8eba0-a61a-4692-8ca5-657613d28cd1-sm.jpg"
