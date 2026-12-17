@@ -1,6 +1,6 @@
 {
-  "_comment": "Now Booking sync 2026-12-16 (prior a0eb891): La Jolla 2->1, Alpharetta 17->16, Summerlin 13->11. 11 Now Booking (4 sold out / 7 open). Opening Soon carried over.",
-  "updated": "2026-12-16",
+  "_comment": "Added Denver, CO Feb 20-21 (Session flite 3614134, 10 booked / 30 open) 2026-12-17. Now Booking sync 2026-12-16 (prior a0eb891): La Jolla 2->1, Alpharetta 17->16, Summerlin 13->11. 11 Now Booking (4 sold out / 7 open). Opening Soon carried over.",
+  "updated": "2026-12-17",
   "scheduled": [
     {
       "city": "Ann Arbor, MI",
@@ -145,7 +145,18 @@
       "sessionUrl": "https://book.usesession.com/s/xYCeTY5xeG",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/70d8eba0-a61a-4692-8ca5-657613d28cd1-sm.jpg"
     },
-
+    {
+      "city": "Denver, CO",
+      "metro": "Denver, CO",
+      "metroTag": "city_denver_co",
+      "weekend": "Feb 20-21",
+      "weekendStart": "2027-02-20",
+      "days": 2,
+      "booked": 10,
+      "spotsLeft": 30,
+      "status": "now_open",
+      "sessionUrl": "https://book.usesession.com/s/mdmBn3kDKV"
+    },
     {
       "city": "Boston, MA",
       "metro": "Boston, MA",
