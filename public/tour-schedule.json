@@ -1,6 +1,6 @@
 {
-  "_comment": "Added Denver, CO Feb 20-21 (Session flite 3614134, 10 booked / 30 open) 2026-12-17. Now Booking sync 2026-12-16 (prior a0eb891): La Jolla 2->1, Alpharetta 17->16, Summerlin 13->11. 11 Now Booking (4 sold out / 7 open). Opening Soon carried over.",
-  "updated": "2026-12-17",
+  "_comment": "Now Booking sync 2026-12-18 (prior: 12/17 on-request Denver add; last daily 12/16 eb4d1c9; 12/17 daily aborted): Alpharetta 16->14, West Palm Beach 4->2, Summerlin 11->7, Denver 30->28 + Denver thumbnail added. Flat: Ann Arbor 2, La Jolla 1, Winter Garden 7, Jax Beach 7. 12 Now Booking (4 sold out / 8 open). Opening Soon carried over.",
+  "updated": "2026-12-18",
   "scheduled": [
     {
       "city": "Ann Arbor, MI",
@@ -100,8 +100,8 @@
       "weekend": "Jan 23-24",
       "weekendStart": "2027-01-23",
       "days": 2,
-      "booked": 36,
-      "spotsLeft": 4,
+      "booked": 38,
+      "spotsLeft": 2,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/VB4tEZFeQz",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ce9f9dca-1316-4ffd-b477-f45fe2adde39-sm.jpg"
@@ -113,8 +113,8 @@
       "weekend": "Jan 24",
       "weekendStart": "2027-01-24",
       "days": 1,
-      "booked": 4,
-      "spotsLeft": 16,
+      "booked": 6,
+      "spotsLeft": 14,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/vx08Mwvt_0",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ff70a512-3fd5-4410-8b6f-d53a2e39e724-sm.jpg"
@@ -139,8 +139,8 @@
       "weekend": "Jan 30-31",
       "weekendStart": "2027-01-30",
       "days": 2,
-      "booked": 29,
-      "spotsLeft": 11,
+      "booked": 33,
+      "spotsLeft": 7,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/xYCeTY5xeG",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/70d8eba0-a61a-4692-8ca5-657613d28cd1-sm.jpg"
@@ -152,10 +152,11 @@
       "weekend": "Feb 20-21",
       "weekendStart": "2027-02-20",
       "days": 2,
-      "booked": 10,
-      "spotsLeft": 30,
+      "booked": 12,
+      "spotsLeft": 28,
       "status": "now_open",
-      "sessionUrl": "https://book.usesession.com/s/mdmBn3kDKV"
+      "sessionUrl": "https://book.usesession.com/s/mdmBn3kDKV",
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0a1b2215-6da8-431c-9fbc-f3d70a18b470-sm.jpg"
     },
     {
       "city": "Boston, MA",
