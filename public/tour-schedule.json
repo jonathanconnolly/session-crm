@@ -1,6 +1,6 @@
 {
-  "_comment": "Now Booking sync 2026-12-20 (prior c3f21be): Ann Arbor 2->1, West Palm Beach 2->1, Jacksonville Beach 6->5. Flat: Winter Garden 7, Alpharetta 14, Summerlin 6, Denver 25. 12 Now Booking (5 sold out / 7 open). Opening Soon unchanged (Boston, Dublin). Cap math: 20 bookings per event day.",
-  "updated": "2026-12-20",
+  "_comment": "Now Booking sync 2026-12-21 (prior 8a3f642): Denver 25->24, Alpharetta 14->13, Summerlin 6->5. Flat: Winter Garden 7, Jacksonville Beach 5, Ann Arbor 1, West Palm Beach 1. 12 Now Booking (5 sold out / 7 open). Opening Soon unchanged (Boston, Dublin). Cap math: 20 bookings per event day.",
+  "updated": "2026-12-21",
   "scheduled": [
     {
       "city": "Ann Arbor, MI",
@@ -113,8 +113,8 @@
       "weekend": "Jan 24",
       "weekendStart": "2027-01-24",
       "days": 1,
-      "booked": 6,
-      "spotsLeft": 14,
+      "booked": 7,
+      "spotsLeft": 13,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/vx08Mwvt_0",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ff70a512-3fd5-4410-8b6f-d53a2e39e724-sm.jpg"
@@ -139,8 +139,8 @@
       "weekend": "Jan 30-31",
       "weekendStart": "2027-01-30",
       "days": 2,
-      "booked": 34,
-      "spotsLeft": 6,
+      "booked": 35,
+      "spotsLeft": 5,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/xYCeTY5xeG",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/70d8eba0-a61a-4692-8ca5-657613d28cd1-sm.jpg"
@@ -152,8 +152,8 @@
       "weekend": "Feb 20-21",
       "weekendStart": "2027-02-20",
       "days": 2,
-      "booked": 15,
-      "spotsLeft": 25,
+      "booked": 16,
+      "spotsLeft": 24,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/mdmBn3kDKV",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0a1b2215-6da8-431c-9fbc-f3d70a18b470-sm.jpg"
