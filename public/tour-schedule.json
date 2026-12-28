@@ -1,6 +1,6 @@
 {
-  "_comment": "Now Booking sync 2026-12-24 (prior e7437ef): Ann Arbor SOLD OUT 1->0, Denver 22->15, Winter Garden 6->5, Jacksonville Beach 5->4. Flat: Alpharetta 13, Summerlin 5. 12 Now Booking (7 sold out / 5 open). Opening Soon unchanged (Boston, Dublin). Cap math: 20 bookings per event day.",
-  "updated": "2026-12-24",
+  "_comment": "Now Booking sync 2026-12-28 (prior e7c10cd): Jacksonville Beach SOLD OUT 4->0, Denver 15->13, Alpharetta 13->12, Summerlin 5->4, Winter Garden 5->3. 12 Now Booking (8 sold out / 4 open). Opening Soon unchanged (Boston, Dublin). Cap math: 20 bookings per event day.",
+  "updated": "2026-12-28",
   "scheduled": [
     {
       "city": "Ann Arbor, MI",
@@ -35,8 +35,8 @@
       "weekend": "Jan 9-10",
       "weekendStart": "2027-01-09",
       "days": 2,
-      "booked": 35,
-      "spotsLeft": 5,
+      "booked": 37,
+      "spotsLeft": 3,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/EQ0yNCU1sr",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/796cdb3e-9d70-4c95-a8c0-b9f6fbb9224c-sm.jpg"
@@ -74,9 +74,9 @@
       "weekend": "Jan 16-17",
       "weekendStart": "2027-01-16",
       "days": 2,
-      "booked": 36,
-      "spotsLeft": 4,
-      "status": "now_open",
+      "booked": 40,
+      "spotsLeft": 0,
+      "status": "sold_out",
       "sessionUrl": "https://book.usesession.com/s/pCj9EWxpWQ",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ac82bc98-6b1a-4e10-ac79-55d43397395e-sm.jpg"
     },
@@ -113,8 +113,8 @@
       "weekend": "Jan 24",
       "weekendStart": "2027-01-24",
       "days": 1,
-      "booked": 7,
-      "spotsLeft": 13,
+      "booked": 8,
+      "spotsLeft": 12,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/vx08Mwvt_0",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ff70a512-3fd5-4410-8b6f-d53a2e39e724-sm.jpg"
@@ -139,8 +139,8 @@
       "weekend": "Jan 30-31",
       "weekendStart": "2027-01-30",
       "days": 2,
-      "booked": 35,
-      "spotsLeft": 5,
+      "booked": 36,
+      "spotsLeft": 4,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/xYCeTY5xeG",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/70d8eba0-a61a-4692-8ca5-657613d28cd1-sm.jpg"
@@ -152,8 +152,8 @@
       "weekend": "Feb 20-21",
       "weekendStart": "2027-02-20",
       "days": 2,
-      "booked": 25,
-      "spotsLeft": 15,
+      "booked": 27,
+      "spotsLeft": 13,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/mdmBn3kDKV",
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0a1b2215-6da8-431c-9fbc-f3d70a18b470-sm.jpg"
