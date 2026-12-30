@@ -1,6 +1,6 @@
 {
-  "_comment": "Now Booking sync 2026-12-28 (prior e7c10cd): Jacksonville Beach SOLD OUT 4->0, Denver 15->13, Alpharetta 13->12, Summerlin 5->4, Winter Garden 5->3. 12 Now Booking (8 sold out / 4 open). Opening Soon unchanged (Boston, Dublin). Cap math: 20 bookings per event day.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
+  "_comment": "Built by Studio from Session copies and Studio events: 18 now booking (10 sold out).",
   "scheduled": [
     {
       "city": "Ann Arbor, MI",
@@ -9,76 +9,120 @@
       "weekend": "Jan 9",
       "weekendStart": "2027-01-09",
       "days": 1,
-      "booked": 20,
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/fb1830e1-d21c-49bc-8e12-e289928de36b-sm.jpg",
       "spotsLeft": 0,
+      "booked": 21,
       "status": "sold_out",
       "sessionUrl": "https://book.usesession.com/s/Rbh9gUthuQ",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/fb1830e1-d21c-49bc-8e12-e289928de36b-sm.jpg"
-    },
-    {
-      "city": "Sausalito, CA",
-      "metro": "San Francisco, CA",
-      "metroTag": "city_san_francisco_ca",
-      "weekend": "Jan 9-10",
-      "weekendStart": "2027-01-09",
-      "days": 2,
-      "booked": 40,
-      "spotsLeft": 0,
-      "status": "sold_out",
-      "sessionUrl": "https://book.usesession.com/s/LOh8nn_6U3",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/091bd343-da11-4274-9fd4-e56fe4e13fdc-sm.jpg"
-    },
-    {
-      "city": "Winter Garden, FL",
-      "metro": "Orlando, FL",
-      "metroTag": "city_orlando_fl",
-      "weekend": "Jan 9-10",
-      "weekendStart": "2027-01-09",
-      "days": 2,
-      "booked": 37,
-      "spotsLeft": 3,
-      "status": "now_open",
-      "sessionUrl": "https://book.usesession.com/s/EQ0yNCU1sr",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/796cdb3e-9d70-4c95-a8c0-b9f6fbb9224c-sm.jpg"
+      "soldOutPage": {
+        "eventId": "3cb94fff-93e3-46f5-a006-3d93528f1d13",
+        "dates": [
+          "2027-01-09"
+        ],
+        "timezone": "America/New_York"
+      },
+      "label": null
     },
     {
       "city": "Birmingham, MI",
-      "metro": "Detroit, MI",
-      "metroTag": "city_detroit_mi",
+      "metro": "Birmingham, MI",
+      "metroTag": "city_birmingham_mi",
       "weekend": "Jan 10",
       "weekendStart": "2027-01-10",
       "days": 1,
-      "booked": 20,
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/9ed73c6b-e076-4b2b-80c3-4328a6a90bf1-sm.jpg",
       "spotsLeft": 0,
+      "booked": 21,
       "status": "sold_out",
       "sessionUrl": "https://book.usesession.com/s/n-zVO9lHY4",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/9ed73c6b-e076-4b2b-80c3-4328a6a90bf1-sm.jpg"
+      "soldOutPage": {
+        "eventId": "93bfb7ae-8d73-4ef0-b521-f24c72d23521",
+        "dates": [
+          "2027-01-10"
+        ],
+        "timezone": "America/New_York"
+      },
+      "label": null
     },
     {
-      "city": "La Jolla, CA",
-      "metro": "San Diego, CA",
-      "metroTag": "city_san_diego_ca",
-      "weekend": "Jan 16-17",
-      "weekendStart": "2027-01-16",
+      "city": "Sausalito, CA",
+      "metro": "Sausalito, CA",
+      "metroTag": "city_sausalito_ca",
+      "weekend": "Jan 9-10",
+      "weekendStart": "2027-01-09",
       "days": 2,
-      "booked": 40,
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/091bd343-da11-4274-9fd4-e56fe4e13fdc-sm.jpg",
       "spotsLeft": 0,
+      "booked": 42,
       "status": "sold_out",
-      "sessionUrl": "https://book.usesession.com/s/2zIHJWk2pP",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/6021469e-1b28-4651-bd86-fdee439abc99-sm.jpg"
+      "sessionUrl": "https://book.usesession.com/s/LOh8nn_6U3",
+      "soldOutPage": {
+        "eventId": "6cec6efb-d7bd-4019-9c69-7dcc4ca6c362",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ],
+        "timezone": "America/Los_Angeles"
+      },
+      "label": null
+    },
+    {
+      "city": "Winter Garden, FL",
+      "metro": "Winter Garden, FL",
+      "metroTag": "city_winter_garden_fl",
+      "weekend": "Jan 9-10",
+      "weekendStart": "2027-01-09",
+      "days": 2,
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/796cdb3e-9d70-4c95-a8c0-b9f6fbb9224c-sm.jpg",
+      "spotsLeft": 0,
+      "booked": 42,
+      "status": "sold_out",
+      "sessionUrl": "https://book.usesession.com/s/EQ0yNCU1sr",
+      "soldOutPage": {
+        "eventId": "6a8dff2c-7733-41b6-a9c0-22fc6d9f0e35",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ],
+        "timezone": "America/New_York"
+      },
+      "label": null
     },
     {
       "city": "Jacksonville Beach, FL",
-      "metro": "Jacksonville, FL",
-      "metroTag": "city_jacksonville_fl",
+      "metro": "Jacksonville Beach, FL",
+      "metroTag": "city_jacksonville_beach_fl",
       "weekend": "Jan 16-17",
       "weekendStart": "2027-01-16",
       "days": 2,
-      "booked": 40,
-      "spotsLeft": 0,
-      "status": "sold_out",
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ac82bc98-6b1a-4e10-ac79-55d43397395e-sm.jpg",
+      "spotsLeft": 4,
+      "booked": 38,
+      "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/pCj9EWxpWQ",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ac82bc98-6b1a-4e10-ac79-55d43397395e-sm.jpg"
+      "label": null
+    },
+    {
+      "city": "La Jolla, CA",
+      "metro": "La Jolla, CA",
+      "metroTag": "city_la_jolla_ca",
+      "weekend": "Jan 16-17",
+      "weekendStart": "2027-01-16",
+      "days": 2,
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/6021469e-1b28-4651-bd86-fdee439abc99-sm.jpg",
+      "spotsLeft": 0,
+      "booked": 42,
+      "status": "sold_out",
+      "sessionUrl": "https://book.usesession.com/s/2zIHJWk2pP",
+      "soldOutPage": {
+        "eventId": "eadfb1d7-e4ec-4f95-9359-f24502044e24",
+        "dates": [
+          "2027-01-16",
+          "2027-01-17"
+        ],
+        "timezone": "America/Los_Angeles"
+      },
+      "label": null
     },
     {
       "city": "Atlanta, GA",
@@ -87,11 +131,19 @@
       "weekend": "Jan 23",
       "weekendStart": "2027-01-23",
       "days": 1,
-      "booked": 20,
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/1096e2c0-03c9-4e25-9ef0-b42746a266d2-sm.jpg",
       "spotsLeft": 0,
+      "booked": 21,
       "status": "sold_out",
       "sessionUrl": "https://book.usesession.com/s/XqY--ggIAM",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/1096e2c0-03c9-4e25-9ef0-b42746a266d2-sm.jpg"
+      "soldOutPage": {
+        "eventId": "e92f4521-0a28-4380-99c9-21cfa3816895",
+        "dates": [
+          "2027-01-23"
+        ],
+        "timezone": "America/New_York"
+      },
+      "label": null
     },
     {
       "city": "West Palm Beach, FL",
@@ -100,24 +152,34 @@
       "weekend": "Jan 23-24",
       "weekendStart": "2027-01-23",
       "days": 2,
-      "booked": 40,
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ce9f9dca-1316-4ffd-b477-f45fe2adde39-sm.jpg",
       "spotsLeft": 0,
+      "booked": 42,
       "status": "sold_out",
       "sessionUrl": "https://book.usesession.com/s/VB4tEZFeQz",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ce9f9dca-1316-4ffd-b477-f45fe2adde39-sm.jpg"
+      "soldOutPage": {
+        "eventId": "a569753a-d576-4bf5-98b2-6e228524cd03",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ],
+        "timezone": "America/New_York"
+      },
+      "label": null
     },
     {
       "city": "Alpharetta, GA",
-      "metro": "Atlanta, GA",
-      "metroTag": "city_atlanta_ga",
+      "metro": "Alpharetta, GA",
+      "metroTag": "city_alpharetta_ga",
       "weekend": "Jan 24",
       "weekendStart": "2027-01-24",
       "days": 1,
-      "booked": 8,
-      "spotsLeft": 12,
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ff70a512-3fd5-4410-8b6f-d53a2e39e724-sm.jpg",
+      "spotsLeft": 8,
+      "booked": 13,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/vx08Mwvt_0",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ff70a512-3fd5-4410-8b6f-d53a2e39e724-sm.jpg"
+      "label": null
     },
     {
       "city": "Dallas, TX",
@@ -126,24 +188,90 @@
       "weekend": "Jan 30-31",
       "weekendStart": "2027-01-30",
       "days": 2,
-      "booked": 40,
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0f2b5d7f-0ba8-4291-af90-35e6f8315d94-sm.jpg",
       "spotsLeft": 0,
+      "booked": 42,
       "status": "sold_out",
       "sessionUrl": "https://book.usesession.com/s/pnoXfl8Sg1",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0f2b5d7f-0ba8-4291-af90-35e6f8315d94-sm.jpg"
+      "soldOutPage": {
+        "eventId": "52f75d1f-3156-4eca-bcbe-03e10b980480",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ],
+        "timezone": "America/Chicago"
+      },
+      "label": null
     },
     {
       "city": "Summerlin, NV",
-      "metro": "Las Vegas, NV",
-      "metroTag": "city_las_vegas_nv",
+      "metro": "Summerlin, NV",
+      "metroTag": "city_summerlin_nv",
       "weekend": "Jan 30-31",
       "weekendStart": "2027-01-30",
       "days": 2,
-      "booked": 36,
-      "spotsLeft": 4,
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/70d8eba0-a61a-4692-8ca5-657613d28cd1-sm.jpg",
+      "spotsLeft": 1,
+      "booked": 41,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/xYCeTY5xeG",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/70d8eba0-a61a-4692-8ca5-657613d28cd1-sm.jpg"
+      "label": null
+    },
+    {
+      "city": "The Woodlands, TX",
+      "metro": "The Woodlands, TX",
+      "metroTag": "city_the_woodlands_tx",
+      "weekend": "Jan 30-31",
+      "weekendStart": "2027-01-30",
+      "days": 2,
+      "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/e2beae83-63f6-4dc3-a43b-4afe32759ab5.jpg",
+      "spotsLeft": 0,
+      "booked": 42,
+      "status": "sold_out",
+      "sessionUrl": "https://www.personalitypopup.com/woodlands-tx/2701",
+      "label": null
+    },
+    {
+      "city": "Boston, MA",
+      "metro": "Boston, MA",
+      "metroTag": "city_boston_ma",
+      "weekend": "Feb 6-7",
+      "weekendStart": "2027-02-06",
+      "days": 2,
+      "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/d097af1e-c4a3-4b53-ad64-9736339909aa.jpg",
+      "spotsLeft": 0,
+      "booked": 42,
+      "status": "sold_out",
+      "sessionUrl": "https://www.personalitypopup.com/boston-ma/2702",
+      "label": null
+    },
+    {
+      "city": "Ridgewood, NJ",
+      "metro": "Ridgewood, NJ",
+      "metroTag": "city_ridgewood_nj",
+      "weekend": "Feb 6-7",
+      "weekendStart": "2027-02-06",
+      "days": 2,
+      "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/4b9b92cf-bc64-4211-b952-d11afa45475c.jpg",
+      "spotsLeft": 2,
+      "booked": 40,
+      "status": "now_open",
+      "sessionUrl": "https://www.personalitypopup.com/ridgewood-nj/2702",
+      "label": null
+    },
+    {
+      "city": "Birmingham, AL",
+      "metro": "Birmingham, AL",
+      "metroTag": "city_birmingham_al",
+      "weekend": "Feb 13",
+      "weekendStart": "2027-02-13",
+      "days": 1,
+      "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/84b827bc-3416-41c2-aeb3-c1dd624d5975.jpg",
+      "spotsLeft": 17,
+      "booked": 4,
+      "status": "now_open",
+      "sessionUrl": "https://www.personalitypopup.com/birmingham-al/2702",
+      "label": null
     },
     {
       "city": "Denver, CO",
@@ -152,33 +280,40 @@
       "weekend": "Feb 20-21",
       "weekendStart": "2027-02-20",
       "days": 2,
-      "booked": 27,
-      "spotsLeft": 13,
+      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0a1b2215-6da8-431c-9fbc-f3d70a18b470-sm.jpg",
+      "spotsLeft": 8,
+      "booked": 34,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/mdmBn3kDKV",
-      "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0a1b2215-6da8-431c-9fbc-f3d70a18b470-sm.jpg"
+      "label": null
     },
     {
-      "city": "Boston, MA",
-      "metro": "Boston, MA",
-      "metroTag": "city_boston_ma",
-      "weekend": "",
-      "weekendStart": "2026-11-01",
+      "city": "Highwood, IL",
+      "metro": "Highwood, IL",
+      "metroTag": "city_highwood_il",
+      "weekend": "Feb 20-21",
+      "weekendStart": "2027-02-20",
       "days": 2,
-      "status": "opening_soon",
-      "sessionUrl": null,
-      "imageUrl": null
+      "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/7453c48d-b54e-42d4-a85d-479acb8edc24.jpg",
+      "spotsLeft": 24,
+      "booked": 18,
+      "status": "now_open",
+      "sessionUrl": "https://www.personalitypopup.com/highwood-il/2702",
+      "label": null
     },
     {
-      "city": "Dublin, OH",
-      "metro": "Columbus, OH",
-      "metroTag": "city_columbus_oh",
-      "weekend": "",
-      "weekendStart": "2026-11-01",
+      "city": "Charleston, SC",
+      "metro": "Charleston, SC",
+      "metroTag": "city_charleston_sc",
+      "weekend": "Feb 27-28",
+      "weekendStart": "2027-02-27",
       "days": 2,
-      "status": "opening_soon",
-      "sessionUrl": null,
-      "imageUrl": null
+      "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/74a791b3-7dda-4ec3-968e-0450fff8de04.jpg",
+      "spotsLeft": 29,
+      "booked": 13,
+      "status": "now_open",
+      "sessionUrl": "https://www.personalitypopup.com/charleston-sc/2702",
+      "label": null
     }
   ]
 }
