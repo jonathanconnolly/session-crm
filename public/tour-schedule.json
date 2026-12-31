@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "_comment": "Built by Studio from Session copies and Studio events: 18 now booking (10 sold out).",
   "scheduled": [
     {
@@ -267,8 +267,8 @@
       "weekendStart": "2027-02-13",
       "days": 1,
       "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/84b827bc-3416-41c2-aeb3-c1dd624d5975.jpg",
-      "spotsLeft": 17,
-      "booked": 4,
+      "spotsLeft": 18,
+      "booked": 3,
       "status": "now_open",
       "sessionUrl": "https://www.personalitypopup.com/birmingham-al/2702",
       "label": null
@@ -281,8 +281,8 @@
       "weekendStart": "2027-02-20",
       "days": 2,
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0a1b2215-6da8-431c-9fbc-f3d70a18b470-sm.jpg",
-      "spotsLeft": 8,
-      "booked": 34,
+      "spotsLeft": 7,
+      "booked": 35,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/mdmBn3kDKV",
       "label": null
