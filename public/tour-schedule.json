@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-31",
-  "_comment": "Built by Studio from Session copies and Studio events: 18 now booking (10 sold out).",
+  "_comment": "Built by Studio from Session copies and Studio events: 20 now booking (10 sold out).",
   "scheduled": [
     {
       "city": "Ann Arbor, MI",
@@ -96,8 +96,8 @@
       "weekendStart": "2027-01-16",
       "days": 2,
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ac82bc98-6b1a-4e10-ac79-55d43397395e-sm.jpg",
-      "spotsLeft": 4,
-      "booked": 38,
+      "spotsLeft": 3,
+      "booked": 39,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/pCj9EWxpWQ",
       "label": null
@@ -274,6 +274,20 @@
       "label": null
     },
     {
+      "city": "Scottsdale, AZ",
+      "metro": "Scottsdale, AZ",
+      "metroTag": "city_scottsdale_az",
+      "weekend": "Feb 13-14",
+      "weekendStart": "2027-02-13",
+      "days": 2,
+      "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/a73d4930-11a8-443d-8dfe-c35f607c3aea.jpg",
+      "spotsLeft": 39,
+      "booked": 3,
+      "status": "now_open",
+      "sessionUrl": "https://www.personalitypopup.com/scottsdale-az/2702",
+      "label": null
+    },
+    {
       "city": "Denver, CO",
       "metro": "Denver, CO",
       "metroTag": "city_denver_co",
@@ -309,10 +323,24 @@
       "weekendStart": "2027-02-27",
       "days": 2,
       "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/74a791b3-7dda-4ec3-968e-0450fff8de04.jpg",
-      "spotsLeft": 29,
-      "booked": 13,
+      "spotsLeft": 27,
+      "booked": 15,
       "status": "now_open",
       "sessionUrl": "https://www.personalitypopup.com/charleston-sc/2702",
+      "label": null
+    },
+    {
+      "city": "Manhattan, NY",
+      "metro": "Manhattan, NY",
+      "metroTag": "city_manhattan_ny",
+      "weekend": "Feb 27",
+      "weekendStart": "2027-02-27",
+      "days": 1,
+      "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/9fac29f1-5c4b-42d0-a2f5-aefcb830d9c9.jpg",
+      "spotsLeft": 13,
+      "booked": 8,
+      "status": "now_open",
+      "sessionUrl": "https://www.personalitypopup.com/manhattan-ny/2702",
       "label": null
     }
   ]
