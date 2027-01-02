@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01",
-  "_comment": "Built by Studio from Session copies and Studio events: 20 now booking (11 sold out).",
+  "updated": "2027-01-02",
+  "_comment": "Built by Studio from Session copies and Studio events: 20 now booking (12 sold out).",
   "scheduled": [
     {
       "city": "Ann Arbor, MI",
@@ -175,8 +175,8 @@
       "weekendStart": "2027-01-24",
       "days": 1,
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/ff70a512-3fd5-4410-8b6f-d53a2e39e724-sm.jpg",
-      "spotsLeft": 7,
-      "booked": 14,
+      "spotsLeft": 6,
+      "booked": 15,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/vx08Mwvt_0",
       "label": null
@@ -261,9 +261,9 @@
       "weekendStart": "2027-02-06",
       "days": 2,
       "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/4b9b92cf-bc64-4211-b952-d11afa45475c.jpg",
-      "spotsLeft": 1,
-      "booked": 41,
-      "status": "now_open",
+      "spotsLeft": 0,
+      "booked": 42,
+      "status": "sold_out",
       "sessionUrl": "https://www.personalitypopup.com/ridgewood-nj/2702",
       "label": null
     },
@@ -275,8 +275,8 @@
       "weekendStart": "2027-02-13",
       "days": 1,
       "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/84b827bc-3416-41c2-aeb3-c1dd624d5975.jpg",
-      "spotsLeft": 16,
-      "booked": 5,
+      "spotsLeft": 15,
+      "booked": 6,
       "status": "now_open",
       "sessionUrl": "https://www.personalitypopup.com/birmingham-al/2702",
       "label": null
@@ -289,8 +289,8 @@
       "weekendStart": "2027-02-13",
       "days": 2,
       "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/a73d4930-11a8-443d-8dfe-c35f607c3aea.jpg",
-      "spotsLeft": 31,
-      "booked": 11,
+      "spotsLeft": 28,
+      "booked": 14,
       "status": "now_open",
       "sessionUrl": "https://www.personalitypopup.com/scottsdale-az/2702",
       "label": null
@@ -303,8 +303,8 @@
       "weekendStart": "2027-02-20",
       "days": 2,
       "imageUrl": "https://session.nyc3.cdn.digitaloceanspaces.com/79477/0a1b2215-6da8-431c-9fbc-f3d70a18b470-sm.jpg",
-      "spotsLeft": 7,
-      "booked": 35,
+      "spotsLeft": 4,
+      "booked": 38,
       "status": "now_open",
       "sessionUrl": "https://book.usesession.com/s/mdmBn3kDKV",
       "label": null
@@ -317,8 +317,8 @@
       "weekendStart": "2027-02-20",
       "days": 2,
       "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/7453c48d-b54e-42d4-a85d-479acb8edc24.jpg",
-      "spotsLeft": 16,
-      "booked": 26,
+      "spotsLeft": 14,
+      "booked": 28,
       "status": "now_open",
       "sessionUrl": "https://www.personalitypopup.com/highwood-il/2702",
       "label": null
@@ -345,8 +345,8 @@
       "weekendStart": "2027-02-27",
       "days": 1,
       "imageUrl": "https://studio.personalitypopup.com/api/files/photos/a0000000-0000-4000-8000-000000000001/9fac29f1-5c4b-42d0-a2f5-aefcb830d9c9.jpg",
-      "spotsLeft": 9,
-      "booked": 12,
+      "spotsLeft": 8,
+      "booked": 13,
       "status": "now_open",
       "sessionUrl": "https://www.personalitypopup.com/manhattan-ny/2702",
       "label": null
